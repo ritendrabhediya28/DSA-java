@@ -172,6 +172,7 @@
 | [0020-valid-parentheses](https://github.com/ritendrabhediya28/DSA-java/tree/master/0020-valid-parentheses) |
 | [0402-remove-k-digits](https://github.com/ritendrabhediya28/DSA-java/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/ritendrabhediya28/DSA-java/tree/master/0678-valid-parenthesis-string) |
+| [0990-satisfiability-of-equality-equations](https://github.com/ritendrabhediya28/DSA-java/tree/master/0990-satisfiability-of-equality-equations) |
 ## Math
 |  |
 | ------- |
@@ -196,6 +197,7 @@
 | [0733-flood-fill](https://github.com/ritendrabhediya28/DSA-java/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/ritendrabhediya28/DSA-java/tree/master/0735-asteroid-collision) |
 | [0907-sum-of-subarray-minimums](https://github.com/ritendrabhediya28/DSA-java/tree/master/0907-sum-of-subarray-minimums) |
+| [0990-satisfiability-of-equality-equations](https://github.com/ritendrabhediya28/DSA-java/tree/master/0990-satisfiability-of-equality-equations) |
 | [0994-rotting-oranges](https://github.com/ritendrabhediya28/DSA-java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
 | [1470-shuffle-the-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/1470-shuffle-the-array) |
@@ -287,6 +289,7 @@
 | [0200-number-of-islands](https://github.com/ritendrabhediya28/DSA-java/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ritendrabhediya28/DSA-java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/ritendrabhediya28/DSA-java/tree/master/0785-is-graph-bipartite) |
+| [0990-satisfiability-of-equality-equations](https://github.com/ritendrabhediya28/DSA-java/tree/master/0990-satisfiability-of-equality-equations) |
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
@@ -295,6 +298,7 @@
 | [0210-course-schedule-ii](https://github.com/ritendrabhediya28/DSA-java/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/ritendrabhediya28/DSA-java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/ritendrabhediya28/DSA-java/tree/master/0785-is-graph-bipartite) |
+| [0990-satisfiability-of-equality-equations](https://github.com/ritendrabhediya28/DSA-java/tree/master/0990-satisfiability-of-equality-equations) |
 ## Data Stream
 |  |
 | ------- |
