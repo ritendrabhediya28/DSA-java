@@ -196,6 +196,7 @@
 | [0200-number-of-islands](https://github.com/ritendrabhediya28/DSA-java/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/ritendrabhediya28/DSA-java/tree/master/0239-sliding-window-maximum) |
+| [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/ritendrabhediya28/DSA-java/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/ritendrabhediya28/DSA-java/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ritendrabhediya28/DSA-java/tree/master/0503-next-greater-element-ii) |
@@ -216,6 +217,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/ritendrabhediya28/DSA-java/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
@@ -284,6 +286,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/ritendrabhediya28/DSA-java/tree/master/0239-sliding-window-maximum) |
+| [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -338,12 +341,23 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
