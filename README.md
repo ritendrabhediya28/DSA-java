@@ -184,6 +184,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ritendrabhediya28/DSA-java/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/ritendrabhediya28/DSA-java/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ritendrabhediya28/DSA-java/tree/master/0009-palindrome-number) |
 | [0507-perfect-number](https://github.com/ritendrabhediya28/DSA-java/tree/master/0507-perfect-number) |
@@ -345,6 +346,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ritendrabhediya28/DSA-java/tree/master/0002-add-two-numbers) |
 | [0237-delete-node-in-a-linked-list](https://github.com/ritendrabhediya28/DSA-java/tree/master/0237-delete-node-in-a-linked-list) |
 ## Divide and Conquer
 |  |
@@ -378,4 +380,8 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/ritendrabhediya28/DSA-java/tree/master/0743-network-delay-time) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ritendrabhediya28/DSA-java/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
