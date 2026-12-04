@@ -120,6 +120,7 @@
 | [0733-flood-fill](https://github.com/ritendrabhediya28/DSA-java/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/ritendrabhediya28/DSA-java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ritendrabhediya28/DSA-java/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ritendrabhediya28/DSA-java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ritendrabhediya28/DSA-java/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/ritendrabhediya28/DSA-java/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
@@ -136,6 +137,7 @@
 | [0733-flood-fill](https://github.com/ritendrabhediya28/DSA-java/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/ritendrabhediya28/DSA-java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ritendrabhediya28/DSA-java/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ritendrabhediya28/DSA-java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/ritendrabhediya28/DSA-java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ritendrabhediya28/DSA-java/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -243,6 +245,7 @@
 | [0042-trapping-rain-water](https://github.com/ritendrabhediya28/DSA-java/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/ritendrabhediya28/DSA-java/tree/master/0085-maximal-rectangle) |
 | [0678-valid-parenthesis-string](https://github.com/ritendrabhediya28/DSA-java/tree/master/0678-valid-parenthesis-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ritendrabhediya28/DSA-java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/ritendrabhediya28/DSA-java/tree/master/0907-sum-of-subarray-minimums) |
 ## Bracket Sequences
 |  |
@@ -290,6 +293,7 @@
 | [0239-sliding-window-maximum](https://github.com/ritendrabhediya28/DSA-java/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/ritendrabhediya28/DSA-java/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ritendrabhediya28/DSA-java/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -313,6 +317,7 @@
 | [0547-number-of-provinces](https://github.com/ritendrabhediya28/DSA-java/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/ritendrabhediya28/DSA-java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ritendrabhediya28/DSA-java/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ritendrabhediya28/DSA-java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0990-satisfiability-of-equality-equations](https://github.com/ritendrabhediya28/DSA-java/tree/master/0990-satisfiability-of-equality-equations) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ritendrabhediya28/DSA-java/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/ritendrabhediya28/DSA-java/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
@@ -368,6 +373,7 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/ritendrabhediya28/DSA-java/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ritendrabhediya28/DSA-java/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
