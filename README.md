@@ -129,6 +129,7 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/ritendrabhediya28/DSA-java/tree/master/0102-binary-tree-level-order-traversal) |
+| [0127-word-ladder](https://github.com/ritendrabhediya28/DSA-java/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/ritendrabhediya28/DSA-java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/ritendrabhediya28/DSA-java/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/ritendrabhediya28/DSA-java/tree/master/0207-course-schedule) |
@@ -180,6 +181,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ritendrabhediya28/DSA-java/tree/master/0020-valid-parentheses) |
+| [0127-word-ladder](https://github.com/ritendrabhediya28/DSA-java/tree/master/0127-word-ladder) |
 | [0402-remove-k-digits](https://github.com/ritendrabhediya28/DSA-java/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/ritendrabhediya28/DSA-java/tree/master/0678-valid-parenthesis-string) |
 | [0990-satisfiability-of-equality-equations](https://github.com/ritendrabhediya28/DSA-java/tree/master/0990-satisfiability-of-equality-equations) |
@@ -224,6 +226,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/ritendrabhediya28/DSA-java/tree/master/0127-word-ladder) |
 | [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/ritendrabhediya28/DSA-java/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
@@ -399,4 +402,8 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/ritendrabhediya28/DSA-java/tree/master/0802-find-eventual-safe-states) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/ritendrabhediya28/DSA-java/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
