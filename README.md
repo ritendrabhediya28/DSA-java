@@ -143,6 +143,7 @@
 | [0802-find-eventual-safe-states](https://github.com/ritendrabhediya28/DSA-java/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/ritendrabhediya28/DSA-java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/ritendrabhediya28/DSA-java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ritendrabhediya28/DSA-java/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/ritendrabhediya28/DSA-java/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Stack
@@ -215,6 +216,7 @@
 | [0990-satisfiability-of-equality-equations](https://github.com/ritendrabhediya28/DSA-java/tree/master/0990-satisfiability-of-equality-equations) |
 | [0994-rotting-oranges](https://github.com/ritendrabhediya28/DSA-java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/ritendrabhediya28/DSA-java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1470-shuffle-the-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/1929-concatenation-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -289,6 +291,7 @@
 | [0733-flood-fill](https://github.com/ritendrabhediya28/DSA-java/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/ritendrabhediya28/DSA-java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/ritendrabhediya28/DSA-java/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Sliding Window
 |  |
 | ------- |
