@@ -98,6 +98,7 @@
 |  |
 | ------- |
 | [0701-insert-into-a-binary-search-tree](https://github.com/ritendrabhediya28/DSA-java/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1631-path-with-minimum-effort](https://github.com/ritendrabhediya28/DSA-java/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
 |  |
 | ------- |
@@ -124,6 +125,7 @@
 | [0802-find-eventual-safe-states](https://github.com/ritendrabhediya28/DSA-java/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ritendrabhediya28/DSA-java/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1631-path-with-minimum-effort](https://github.com/ritendrabhediya28/DSA-java/tree/master/1631-path-with-minimum-effort) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/ritendrabhediya28/DSA-java/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Breadth-First Search
 |  |
@@ -145,6 +147,7 @@
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ritendrabhediya28/DSA-java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ritendrabhediya28/DSA-java/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1631-path-with-minimum-effort](https://github.com/ritendrabhediya28/DSA-java/tree/master/1631-path-with-minimum-effort) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/ritendrabhediya28/DSA-java/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Stack
 |  |
@@ -218,6 +221,7 @@
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ritendrabhediya28/DSA-java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1470-shuffle-the-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/1470-shuffle-the-array) |
+| [1631-path-with-minimum-effort](https://github.com/ritendrabhediya28/DSA-java/tree/master/1631-path-with-minimum-effort) |
 | [1929-concatenation-of-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/1929-concatenation-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ritendrabhediya28/DSA-java/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/ritendrabhediya28/DSA-java/tree/master/2104-sum-of-subarray-ranges) |
@@ -292,6 +296,7 @@
 | [0994-rotting-oranges](https://github.com/ritendrabhediya28/DSA-java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ritendrabhediya28/DSA-java/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/ritendrabhediya28/DSA-java/tree/master/1631-path-with-minimum-effort) |
 ## Sliding Window
 |  |
 | ------- |
@@ -304,6 +309,7 @@
 | [0347-top-k-frequent-elements](https://github.com/ritendrabhediya28/DSA-java/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/ritendrabhediya28/DSA-java/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ritendrabhediya28/DSA-java/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1631-path-with-minimum-effort](https://github.com/ritendrabhediya28/DSA-java/tree/master/1631-path-with-minimum-effort) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -318,6 +324,7 @@
 | [0990-satisfiability-of-equality-equations](https://github.com/ritendrabhediya28/DSA-java/tree/master/0990-satisfiability-of-equality-equations) |
 | [1020-number-of-enclaves](https://github.com/ritendrabhediya28/DSA-java/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ritendrabhediya28/DSA-java/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1631-path-with-minimum-effort](https://github.com/ritendrabhediya28/DSA-java/tree/master/1631-path-with-minimum-effort) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/ritendrabhediya28/DSA-java/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Graph Theory
 |  |
@@ -393,6 +400,7 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/ritendrabhediya28/DSA-java/tree/master/0743-network-delay-time) |
+| [1631-path-with-minimum-effort](https://github.com/ritendrabhediya28/DSA-java/tree/master/1631-path-with-minimum-effort) |
 ## Recursion
 |  |
 | ------- |
